@@ -1,1 +1,1 @@
-[Machine Learing] (#Machine Learning)
+[./Machine-Learing] (#Machine Learning)
